@@ -4,7 +4,7 @@ This wiki assumes you have at least a basic understanding of Java and other OOP/
 It also assumes you at least know what [Minecraft](https://minecraft.wiki/w/Minecraft) is, or more specifically [Minecraft Modding](https://minecraft.wiki/w/Mods).\
 Also note that this wiki may be out of date, maybe even significantly. Always check the newest updates for api changes.
 
-## Your First Mod
+# Your First Mod
 
 *The mod created here is viewable in the [`examplemod`](https://github.com/GirlInPurple/onedsix/tree/master/examplemod) directory.*
 
@@ -176,7 +176,7 @@ And you're done! ...for the most part.\
 The mod will build successfully and add an item to the game, but the item uses `error.png` as its texture and model, and thats not great. It doesnt even have a name!\
 Thats where you come in, thats your job to figure out. Have fun!
 
-## So... about ASM?
+# So... about ASM?
 
 [ASM](https://asm.ow2.io/) is a framework for modifying Java Bytecode at runtime, and many projects use it, like [SpongePowered/Mixin](https://github.com/SpongePowered/Mixin), [ByteBuddy](https://bytebuddy.net/#/), and many others.\
 1D6 has a hook for "safely" modifying game code before launch, the `AsmPhase` interface. 
@@ -228,6 +228,6 @@ public class AsmHandler implements AsmPhaseListener {
 
 All I ask of you is to be *very careful* what you do with this power. ASM breaks stuff, alot.
 
-## More Advanced APIS
+# More Advanced APIS
 
 TODO
